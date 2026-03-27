@@ -1,0 +1,10 @@
+{
+  "description": "React is a free and open-source front-end JavaScript library for building user interfaces based on UI components. It is maintained by Meta and a community of individual developers and companies.",
+  "resources": [
+    { "title": "React Documentation - Quick Start", "url": "https://react.dev/learn", "type": "article" },
+    { "title": "Josh W. Comeau - The Joy of React", "url": "https://www.joyofreact.com/", "type": "article" }
+  ],
+  "paidResources": [
+    { "title": "Epic React by Kent C. Dodds", "url": "https://epicreact.dev/" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "description": "Cascading Style Sheets (CSS) is a style sheet language used for describing the presentation of a document written in a markup language like HTML. CSS is a cornerstone technology of the World Wide Web, alongside HTML and JavaScript.",
+  "resources": [
+    { "title": "MDN Web Docs - CSS basics", "url": "https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/CSS_basics", "type": "article" },
+    { "title": "CSS-Tricks - A Complete Guide to Flexbox", "url": "https://css-tricks.com/snippets/css/a-guide-to-flexbox/", "type": "article" }
+  ],
+  "paidResources": [
+    { "title": "CSS: The Definitive Guide", "url": "https://www.oreilly.com/library/view/css-the-definitive/9781449325053/" }
+  ]
+}

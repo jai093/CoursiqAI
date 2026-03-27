@@ -1,0 +1,5 @@
+[
+  { "nodeId": "python", "text": "Python" },
+  { "nodeId": "django", "text": "Django" },
+  { "nodeId": "db", "text": "Database" }
+]

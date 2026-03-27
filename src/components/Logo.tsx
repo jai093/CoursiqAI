@@ -18,7 +18,7 @@ const Logo = ({ className = "flex items-center gap-2", iconSize = 20, showText =
         }}
       >
         <img 
-          src="/src/assets/logo.png" 
+          src="/logo.png" 
           alt="Coursiq" 
           className="w-full h-full object-cover"
           onError={(e) => {

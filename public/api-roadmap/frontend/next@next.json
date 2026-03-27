@@ -1,0 +1,10 @@
+{
+  "description": "Next.js is an open-source web development framework created by Vercel enabling React-based web applications with server-side rendering and generating static websites.",
+  "resources": [
+    { "title": "Next.js Documentation", "url": "https://nextjs.org/docs", "type": "article" },
+    { "title": "Next.js Learn Course", "url": "https://nextjs.org/learn", "type": "article" }
+  ],
+  "paidResources": [
+    { "title": "Next.js Conf Tickets", "url": "https://nextjs.org/conf" }
+  ]
+}

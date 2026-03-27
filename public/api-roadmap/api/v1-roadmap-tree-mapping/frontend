@@ -1,0 +1,7 @@
+[
+  { "nodeId": "html", "text": "HTML" },
+  { "nodeId": "css", "text": "CSS" },
+  { "nodeId": "js", "text": "JavaScript" },
+  { "nodeId": "react", "text": "React" },
+  { "nodeId": "next", "text": "Next.js" }
+]

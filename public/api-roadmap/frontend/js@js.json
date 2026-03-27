@@ -1,0 +1,10 @@
+{
+  "description": "JavaScript, often abbreviated as JS, is a programming language that is one of the core technologies of the World Wide Web, alongside HTML and CSS. Over 97% of websites use JavaScript on the client side for web page behavior.",
+  "resources": [
+    { "title": "JavaScript.info - The Modern JavaScript Tutorial", "url": "https://javascript.info/", "type": "article" },
+    { "title": "Eloquent JavaScript", "url": "https://eloquentjavascript.net/", "type": "article" }
+  ],
+  "paidResources": [
+    { "title": "You Don't Know JS Yet", "url": "https://github.com/getify/You-Dont-Know-JS" }
+  ]
+}
