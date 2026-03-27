@@ -1,0 +1,10 @@
+{
+  "description": "Welcome to the typescript roadmap. This guide covers everything from basics to advanced topics.",
+  "resources": [
+    {
+      "title": "Official typescript Documentation",
+      "url": "#",
+      "type": "article"
+    }
+  ]
+}

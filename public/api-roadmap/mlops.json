@@ -1,0 +1,49 @@
+{
+  "nodes": [
+    {
+      "id": "start",
+      "type": "topic",
+      "position": {
+        "x": 100,
+        "y": 100
+      },
+      "data": {
+        "label": "Start mlops"
+      }
+    },
+    {
+      "id": "fundamental",
+      "type": "topic",
+      "position": {
+        "x": 100,
+        "y": 300
+      },
+      "data": {
+        "label": "mlops Fundamentals"
+      }
+    },
+    {
+      "id": "advanced",
+      "type": "topic",
+      "position": {
+        "x": 100,
+        "y": 500
+      },
+      "data": {
+        "label": "Advanced mlops"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1-2",
+      "source": "start",
+      "target": "fundamental"
+    },
+    {
+      "id": "e2-3",
+      "source": "fundamental",
+      "target": "advanced"
+    }
+  ]
+}

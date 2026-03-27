@@ -1,5 +1,14 @@
 [
-  { "nodeId": "python", "text": "Python" },
-  { "nodeId": "django", "text": "Django" },
-  { "nodeId": "db", "text": "Database" }
+  {
+    "nodeId": "start",
+    "text": "Introduction"
+  },
+  {
+    "nodeId": "fundamental",
+    "text": "Fundamentals"
+  },
+  {
+    "nodeId": "advanced",
+    "text": "Deep Dive"
+  }
 ]

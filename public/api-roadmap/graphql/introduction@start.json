@@ -1,0 +1,10 @@
+{
+  "description": "Welcome to the graphql roadmap. This guide covers everything from basics to advanced topics.",
+  "resources": [
+    {
+      "title": "Official graphql Documentation",
+      "url": "#",
+      "type": "article"
+    }
+  ]
+}

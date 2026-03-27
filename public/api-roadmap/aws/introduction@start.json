@@ -1,0 +1,10 @@
+{
+  "description": "Welcome to the aws roadmap. This guide covers everything from basics to advanced topics.",
+  "resources": [
+    {
+      "title": "Official aws Documentation",
+      "url": "#",
+      "type": "article"
+    }
+  ]
+}

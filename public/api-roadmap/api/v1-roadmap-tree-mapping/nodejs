@@ -1,0 +1,14 @@
+[
+  {
+    "nodeId": "start",
+    "text": "Introduction"
+  },
+  {
+    "nodeId": "fundamental",
+    "text": "Fundamentals"
+  },
+  {
+    "nodeId": "advanced",
+    "text": "Deep Dive"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "description": "Welcome to the rust roadmap. This guide covers everything from basics to advanced topics.",
+  "resources": [
+    {
+      "title": "Official rust Documentation",
+      "url": "#",
+      "type": "article"
+    }
+  ]
+}

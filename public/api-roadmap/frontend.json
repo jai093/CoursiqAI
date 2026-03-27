@@ -1,15 +1,49 @@
 {
   "nodes": [
-    { "id": "html", "type": "topic", "position": { "x": 100, "y": 100 }, "data": { "label": "HTML" } },
-    { "id": "css", "type": "topic", "position": { "x": 100, "y": 200 }, "data": { "label": "CSS" } },
-    { "id": "js", "type": "topic", "position": { "x": 100, "y": 300 }, "data": { "label": "JavaScript" } },
-    { "id": "react", "type": "topic", "position": { "x": 100, "y": 400 }, "data": { "label": "React" } },
-    { "id": "next", "type": "topic", "position": { "x": 100, "y": 500 }, "data": { "label": "Next.js" } }
+    {
+      "id": "start",
+      "type": "topic",
+      "position": {
+        "x": 100,
+        "y": 100
+      },
+      "data": {
+        "label": "Start frontend"
+      }
+    },
+    {
+      "id": "fundamental",
+      "type": "topic",
+      "position": {
+        "x": 100,
+        "y": 300
+      },
+      "data": {
+        "label": "frontend Fundamentals"
+      }
+    },
+    {
+      "id": "advanced",
+      "type": "topic",
+      "position": {
+        "x": 100,
+        "y": 500
+      },
+      "data": {
+        "label": "Advanced frontend"
+      }
+    }
   ],
   "edges": [
-    { "id": "e1-2", "source": "html", "target": "css" },
-    { "id": "e2-3", "source": "css", "target": "js" },
-    { "id": "e3-4", "source": "js", "target": "react" },
-    { "id": "e4-5", "source": "react", "target": "next" }
+    {
+      "id": "e1-2",
+      "source": "start",
+      "target": "fundamental"
+    },
+    {
+      "id": "e2-3",
+      "source": "fundamental",
+      "target": "advanced"
+    }
   ]
 }

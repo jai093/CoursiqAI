@@ -1,0 +1,10 @@
+{
+  "description": "Welcome to the kubernetes roadmap. This guide covers everything from basics to advanced topics.",
+  "resources": [
+    {
+      "title": "Official kubernetes Documentation",
+      "url": "#",
+      "type": "article"
+    }
+  ]
+}

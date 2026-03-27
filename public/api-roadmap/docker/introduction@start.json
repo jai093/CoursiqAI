@@ -1,0 +1,10 @@
+{
+  "description": "Welcome to the docker roadmap. This guide covers everything from basics to advanced topics.",
+  "resources": [
+    {
+      "title": "Official docker Documentation",
+      "url": "#",
+      "type": "article"
+    }
+  ]
+}

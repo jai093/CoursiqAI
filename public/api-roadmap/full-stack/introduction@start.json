@@ -1,0 +1,10 @@
+{
+  "description": "Welcome to the full-stack roadmap. This guide covers everything from basics to advanced topics.",
+  "resources": [
+    {
+      "title": "Official full-stack Documentation",
+      "url": "#",
+      "type": "article"
+    }
+  ]
+}

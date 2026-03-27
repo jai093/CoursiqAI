@@ -1,11 +1,49 @@
 {
   "nodes": [
-    { "id": "python", "type": "topic", "position": { "x": 100, "y": 100 }, "data": { "label": "Python" } },
-    { "id": "django", "type": "topic", "position": { "x": 100, "y": 200 }, "data": { "label": "Django" } },
-    { "id": "db", "type": "topic", "position": { "x": 100, "y": 300 }, "data": { "label": "Database" } }
+    {
+      "id": "start",
+      "type": "topic",
+      "position": {
+        "x": 100,
+        "y": 100
+      },
+      "data": {
+        "label": "Start backend"
+      }
+    },
+    {
+      "id": "fundamental",
+      "type": "topic",
+      "position": {
+        "x": 100,
+        "y": 300
+      },
+      "data": {
+        "label": "backend Fundamentals"
+      }
+    },
+    {
+      "id": "advanced",
+      "type": "topic",
+      "position": {
+        "x": 100,
+        "y": 500
+      },
+      "data": {
+        "label": "Advanced backend"
+      }
+    }
   ],
   "edges": [
-    { "id": "e1-2", "source": "python", "target": "django" },
-    { "id": "e2-3", "source": "django", "target": "db" }
+    {
+      "id": "e1-2",
+      "source": "start",
+      "target": "fundamental"
+    },
+    {
+      "id": "e2-3",
+      "source": "fundamental",
+      "target": "advanced"
+    }
   ]
 }
